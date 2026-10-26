@@ -12,7 +12,7 @@
 <header>
   <a class="brand" href="../">Sahver</a>
   <h1>Privaatsuspoliitika</h1>
-  <p class="meta">Kehtib alates 19.10.2026 · muudetud 20.10.2026</p>
+  <p class="meta">Kehtib alates 19.10.2026 · muudetud 26.10.2026</p>
 </header>
 
 <p>Selles dokumendis selgitame lihtsas keeles, milliseid andmeid Sahveri mobiilirakendus (edaspidi <b>Sahver</b>) sinu kohta kogub, milleks neid kasutame, kellega neid jagame ja kuidas saad oma andmed kustutada. Andmeid töötleme kooskõlas isikuandmete kaitse üldmäärusega (GDPR) ja Eesti isikuandmete kaitse seadusega.</p>
@@ -50,11 +50,11 @@
 <h2 id="ai">4. Tehisaru (AI) kasutamine</h2>
 <p>Osa Sahveri funktsioone kasutab tehisaru teenuseid:</p>
 <ul>
-  <li><b>Skaneerimine:</b> sinu tehtud foto saadetakse Google'i tehisarule (<b>Google Gemini</b>), mis tuvastab pildilt tooted, kogused ja kuupäevad. Sahver fotot ei salvesta. Pärast tuvastamist foto kustub.</li>
+  <li><b>Skaneerimine:</b> sinu tehtud foto saadetakse Anthropicu tehisarule (<b>Anthropic Claude</b>), mis tuvastab pildilt tooted, kogused ja kuupäevad. Sahver fotot ei salvesta. Pärast tuvastamist foto kustub.</li>
   <li><b>Retseptid:</b> retseptide koostamiseks saadetakse tehisarule sinu sahvri toodete nimed, kogused, aegumiseni jäänud päevad, valitud portsjonite arv ning pere valitud allergiad ja dieedid. Nime ega e-posti ei saadeta. Aegunud tooteid retseptides ei kasutata.</li>
   <li><b>Aegumise hinnang:</b> kui kuupäeva pole, saadetakse tehisarule ainult toote nimi.</li>
 </ul>
-<p>Põhiteenus on Google Gemini. Kui see on ajutiselt üle koormatud, võidakse sama päring saata varuteenusele <b>Anthropic Claude</b>. Kasutame teenuseid seadistusega, mis ei salvesta päringuid ja ei kasuta neid tehisaru treenimiseks. Mõlemad teenusepakkujad töötlevad andmeid meie volitatud töötlejana.</p>
+<p>Kõik tehisaru päringud teeb <b>Anthropic Claude</b>. Anthropic ei kasuta päringuid tehisaru treenimiseks ja töötleb andmeid meie volitatud töötlejana.</p>
 <div class="note">Ära pildista inimesi ega dokumente, millel on isikuandmeid. Ostutšekil võivad olla kaardi viimased numbrid või muu info. Soovi korral kata need enne pildistamist kinni. Sahver vajab ainult toodete ridu.</div>
 <p>Tehisaru tulemused on pakkumised, mille saad enne salvestamist üle vaadata ja muuta. Me ei tee sinu kohta automatiseeritud otsuseid, millel oleks sulle õiguslik või muu märkimisväärne mõju.</p>
 
@@ -65,8 +65,7 @@
 <table>
 <tr><th>Teenus</th><th>Milleks</th><th>Asukoht</th></tr>
 <tr><td>Supabase</td><td>Andmebaas, kontod ja serverifunktsioonid</td><td>Andmed asuvad ELis (Pariis, Prantsusmaa); ettevõte USAs</td></tr>
-<tr><td>Google (Gemini API)</td><td>Fotode ja toodete tuvastamine, retseptid</td><td>USA ja EL</td></tr>
-<tr><td>Anthropic (Claude API)</td><td>Varuteenus samadeks AI päringuteks</td><td>USA</td></tr>
+<tr><td>Anthropic (Claude API)</td><td>Fotode ja toodete tuvastamine, retseptid, aegumise hinnang</td><td>USA</td></tr>
 <tr><td>Brevo</td><td>Teenusega seotud e-kirjade saatmine</td><td>EL (Prantsusmaa)</td></tr>
 <tr><td>Expo</td><td>Rakenduse uuenduste edastamine telefoni (näeb IP-aadressi ja seadme tüüpi)</td><td>USA</td></tr>
 <tr><td>Open Food Facts</td><td>Toote toiteväärtuse leidmine. Saadetakse ainult tootepakendi vöötkood.</td><td>EL (Prantsusmaa)</td></tr>
@@ -76,7 +75,7 @@
 <p>Andmeid võime avaldada ka ametiasutusele, kui seadus meid selleks kohustab.</p>
 
 <h2 id="valjaspool-el">6. Andmete edastamine väljapoole Euroopa Liitu</h2>
-<p>Mõned teenusepakkujad (Google, Anthropic, Expo, Supabase'i ettevõte) asuvad USAs. Sellisel juhul toimub edastamine EL–USA andmekaitseraamistiku (EU-U.S. Data Privacy Framework) või Euroopa Komisjoni kinnitatud lepingutingimuste (standard contractual clauses) alusel, mis tagavad ELiga võrreldava kaitse.</p>
+<p>Mõned teenusepakkujad (Anthropic, Expo, Supabase'i ettevõte) asuvad USAs. Sellisel juhul toimub edastamine EL–USA andmekaitseraamistiku (EU-U.S. Data Privacy Framework) või Euroopa Komisjoni kinnitatud lepingutingimuste (standard contractual clauses) alusel, mis tagavad ELiga võrreldava kaitse.</p>
 
 <h2 id="sailitamine">7. Kui kaua andmeid hoiame</h2>
 <ul>
