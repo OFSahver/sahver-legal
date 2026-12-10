@@ -20,12 +20,16 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
     Kirjuta meile
   </a>
+  <button class="button secondary" type="button" id="copy-email">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h2"/></svg>
+    <span>Kopeeri aadress</span>
+  </button>
   <a class="button secondary" href="https://www.instagram.com/of.sahver/" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
     @of.sahver
   </a>
 </div>
-<p class="meta">E-post: <a href="mailto:ofsahverapp@gmail.com">ofsahverapp@gmail.com</a>. Vea korral kirjuta, mida tegid ja mis telefon sul on (iPhone või Android).</p>
+<p class="meta">Kui e-posti rakendus ei avanenud, kirjuta aadressile <a href="mailto:ofsahverapp@gmail.com">ofsahverapp@gmail.com</a> või <a href="https://mail.google.com/mail/?view=cm&amp;to=ofsahverapp@gmail.com&amp;su=Sahveri%20tagasiside" target="_blank" rel="noopener">kirjuta Gmailis</a>. Vea korral kirjuta, mida tegid ja mis telefon sul on (iPhone või Android).</p>
 
 <h2>Korduma kippuvad küsimused</h2>
 
@@ -69,5 +73,37 @@
   <p>ÕF Sahver · <a href="mailto:ofsahverapp@gmail.com">ofsahverapp@gmail.com</a> · <a href="https://www.instagram.com/of.sahver/" target="_blank" rel="noopener">Instagram</a></p>
 </footer>
 </main>
+<script>
+  // Kopeerib e-posti aadressi, kui seadmes pole e-posti rakendust.
+  (function () {
+    var button = document.getElementById('copy-email');
+    var label = button.querySelector('span');
+    var email = 'ofsahverapp@gmail.com';
+    function done(text) {
+      label.textContent = text;
+      setTimeout(function () { label.textContent = 'Kopeeri aadress'; }, 2500);
+    }
+    function fallback() {
+      var field = document.createElement('textarea');
+      field.value = email;
+      field.setAttribute('readonly', '');
+      field.style.position = 'absolute';
+      field.style.left = '-9999px';
+      document.body.appendChild(field);
+      field.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(field);
+      done(ok ? 'Kopeeritud' : email);
+    }
+    button.addEventListener('click', function () {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(function () { done('Kopeeritud'); }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  })();
+</script>
 </body>
 </html>
