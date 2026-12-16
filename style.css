@@ -96,6 +96,12 @@ footer { margin-top: 40px; color: var(--ink2); font-size: 15px; border-top: 1px 
 }
 .cards a strong { color: var(--ink); font-weight: 700; font-size: 18px; }
 
+.provider { background: var(--note); border: 1px solid var(--note-line); border-radius: 18px; padding: 14px 18px; margin: 16px 0; }
+.provider p { margin: 0; }
+.provider p + p { margin-top: 4px; }
+/* Täitmata andmed: punasega, et neid ei avaldataks kogemata. */
+.todo { color: #b3261e; font-weight: 700; }
+
 /* Nupud nagu rakenduses. */
 .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 8px; }
 .button {
@@ -114,6 +120,15 @@ footer { margin-top: 40px; color: var(--ink2); font-size: 15px; border-top: 1px 
 .button { border: none; cursor: pointer; font-family: inherit; }
 .button.secondary { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
 .button svg { width: 22px; height: 22px; flex: none; }
+
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
+.plan { background: var(--surface); border-radius: 22px; box-shadow: var(--shadow); padding: 18px 20px; }
+.plan p { margin: 0; }
+.plan-name { font-weight: 700; font-size: 19px; }
+.plan-price { font-weight: 700; font-size: 28px; letter-spacing: -0.5px; margin-top: 2px !important; }
+.plan-price span { font-size: 16px; font-weight: 500; color: var(--ink2); letter-spacing: 0; }
+.plan ul { margin: 10px 0 0; padding-left: 20px; color: var(--ink2); }
+.plan-notes { color: var(--ink2); }
 
 /* Korduma kippuvad küsimused. */
 details {

@@ -12,13 +12,20 @@
 <header>
   <a class="brand" href="../">Sahver</a>
   <h1>Privaatsuspoliitika</h1>
-  <p class="meta">Kehtib alates 19.10.2026 · muudetud 26.10.2026</p>
+  <p class="meta">Kehtib alates 19.10.2026 · muudetud 10.12.2026</p>
 </header>
 
 <p>Selles dokumendis selgitame lihtsas keeles, milliseid andmeid Sahveri mobiilirakendus (edaspidi <b>Sahver</b>) sinu kohta kogub, milleks neid kasutame, kellega neid jagame ja kuidas saad oma andmed kustutada. Andmeid töötleme kooskõlas isikuandmete kaitse üldmäärusega (GDPR) ja Eesti isikuandmete kaitse seadusega.</p>
 
 <h2 id="vastutaja">1. Kes vastutab sinu andmete eest</h2>
 <p>Sinu isikuandmete vastutav töötleja on <b>ÕF Sahver</b> (õpilasfirma), kes arendab ja pakub Sahverit.</p>
+<div class="provider">
+  <p><b>Vastutav töötleja</b></p>
+  <p>ÕF Sahver (õpilasfirma)<br>
+  Vastutav isik: Morten Kurvits<br>
+  Aadress: Kohtu 2-2, 10138 Tallinn<br>
+  E-post: <a href="mailto:ofsahverapp@gmail.com">ofsahverapp@gmail.com</a></p>
+</div>
 <p>Kontakt kõigis andmetega seotud küsimustes: <a href="mailto:ofsahverapp@gmail.com">ofsahverapp@gmail.com</a></p>
 
 <h2 id="andmed">2. Milliseid andmeid kogume</h2>
@@ -31,7 +38,8 @@
 <tr><td>Allergiad ja dieedid</td><td>Pere seadetes vabatahtlikult valitud allergiad ja dieedid (nt pähklivaba, gluteenivaba, taimetoit) ning vabas vormis kirjutatud muud välditavad toidud (nt „maasikad, kiivi“). Need on seotud perega, mitte konkreetse inimesega, ja neid näevad kõik pere liikmed.</td></tr>
 <tr><td>Retseptid</td><td>Sinu soovil koostatud ja salvestatud retseptid.</td></tr>
 <tr><td>Fotod</td><td>Toodete ja ostutšekkide fotod, mida skaneerimiseks teed või valid. <b>Fotosid ei salvestata</b> – need saadetakse ainult tuvastamiseks (vt punkt 4).</td></tr>
-<tr><td>Kasutuse loendurid</td><td>Mitu skaneeringut ja retseptipäringut on päeva jooksul tehtud (päevalimiitide jaoks).</td></tr>
+<tr><td>Kasutuse loendurid</td><td>Mitu skaneeringut ja retseptipäringut on pere päeva jooksul teinud (päevalimiitide jaoks).</td></tr>
+<tr><td>Tellimuse andmed</td><td>Pere pakett (üksik või pere), tellimuse olek, kehtivuse lõpp, kas käib prooviaeg, kas tellimus uueneb, pood (App Store või Google Play) ning poe toote ja tehingu tunnus. <b>Kaardi- ja pangaandmeid me ei näe ega hoia</b> – makse teeb pood.</td></tr>
 <tr><td>Turvaandmed</td><td>Valede paroolide arv ja aeg e-posti aadressi kohta ning valede kutsekoodide katsete aeg. Neid kasutame ainult konto kaitsmiseks.</td></tr>
 <tr><td>Tehnilised andmed</td><td>Serveri tavapärased logid (nt IP-aadress, aeg, päringu tüüp), mis tekivad rakenduse kasutamisel.</td></tr>
 </table>
@@ -41,6 +49,7 @@
 <h2 id="eesmargid">3. Milleks andmeid kasutame ja millisel alusel</h2>
 <ul>
   <li><b>Teenuse pakkumine</b> (konto, pere ühine sahver, poenimekiri, skaneerimine, retseptid, teavitused). Alus: leping ehk kasutustingimused (GDPR art 6 lg 1 p b).</li>
+  <li><b>Tellimuse haldamine</b> (kas perel on kehtiv tellimus, milline pakett ja millised limiidid). Alus: leping (art 6 lg 1 p b).</li>
   <li><b>Turvalisus ja kuritarvituste vältimine</b> (sisselogimise lukustus, katsete piiramine, logid). Alus: meie õigustatud huvi hoida kontod ja teenus turvalisena (art 6 lg 1 p f).</li>
   <li><b>Teenusega seotud e-kirjad</b> (kinnituskood, parooli taastamine, hoiatus kahtlase sisselogimise kohta). Alus: leping ja õigustatud huvi. Turunduskirju me ei saada.</li>
   <li><b>Allergiad ja dieedid.</b> Allergia võib olla terviseandmeteks. Neid töötleme ainult sinu selgesõnalisel nõusolekul (GDPR art 9 lg 2 p a), mille annad valiku tegemisega, ja ainult retseptide koostamiseks. Nõusoleku saad igal ajal tagasi võtta, kui eemaldad valiku Pere vahelehel.</li>
@@ -66,16 +75,18 @@
 <tr><th>Teenus</th><th>Milleks</th><th>Asukoht</th></tr>
 <tr><td>Supabase</td><td>Andmebaas, kontod ja serverifunktsioonid</td><td>Andmed asuvad ELis (Pariis, Prantsusmaa); ettevõte USAs</td></tr>
 <tr><td>Anthropic (Claude API)</td><td>Fotode ja toodete tuvastamine, retseptid, aegumise hinnang</td><td>USA</td></tr>
+<tr><td>RevenueCat</td><td>Tellimuse oleku kontrollimine poest. Saab pere juhusliku tunnuse (mitte nime ega e-posti), ostu andmed (toode, aeg, hind, riik, poe tehingu tunnus) ning tehnilised andmed (IP-aadress, seadme tüüp, rakenduse versioon).</td><td>USA</td></tr>
 <tr><td>Brevo</td><td>Teenusega seotud e-kirjade saatmine</td><td>EL (Prantsusmaa)</td></tr>
 <tr><td>Expo</td><td>Rakenduse uuenduste edastamine telefoni (näeb IP-aadressi ja seadme tüüpi)</td><td>USA</td></tr>
 <tr><td>Open Food Facts</td><td>Toote toiteväärtuse leidmine. Saadetakse ainult tootepakendi vöötkood.</td><td>EL (Prantsusmaa)</td></tr>
 <tr><td>Have I Been Pwned</td><td>Registreerimisel kontrollitakse, kas parool on andmeleketes olnud. Parool ise telefonist ei lahku, saadetakse ainult 5 märki selle räsist.</td><td>Ülemaailmne</td></tr>
 </table>
 </div>
+<p><b>App Store ja Google Play:</b> tellimuse ostad ja selle eest maksad poe kaudu. Apple ja Google töötlevad sinu makse- ja kontoandmeid iseseisva vastutava töötlejana oma privaatsustingimuste järgi. Meile annavad nad teada ainult tellimuse oleku, mitte sinu makseandmeid.</p>
 <p>Andmeid võime avaldada ka ametiasutusele, kui seadus meid selleks kohustab.</p>
 
 <h2 id="valjaspool-el">6. Andmete edastamine väljapoole Euroopa Liitu</h2>
-<p>Mõned teenusepakkujad (Anthropic, Expo, Supabase'i ettevõte) asuvad USAs. Sellisel juhul toimub edastamine EL–USA andmekaitseraamistiku (EU-U.S. Data Privacy Framework) või Euroopa Komisjoni kinnitatud lepingutingimuste (standard contractual clauses) alusel, mis tagavad ELiga võrreldava kaitse.</p>
+<p>Mõned teenusepakkujad (Anthropic, RevenueCat, Expo, Supabase'i ettevõte) asuvad USAs. Sellisel juhul toimub edastamine EL–USA andmekaitseraamistiku (EU-U.S. Data Privacy Framework) või Euroopa Komisjoni kinnitatud lepingutingimuste (standard contractual clauses) alusel, mis tagavad ELiga võrreldava kaitse.</p>
 
 <h2 id="sailitamine">7. Kui kaua andmeid hoiame</h2>
 <ul>
@@ -84,6 +95,7 @@
   <li><b>Fotosid</b> ei salvestata üldse.</li>
   <li><b>Turvaandmed</b> (valed paroolid, valed kutsekoodid) kustuvad üldjuhul ööpäeva jooksul.</li>
   <li><b>Kasutuse loendurid</b> on seotud kontoga või perega ja kustuvad koos nendega.</li>
+  <li><b>Tellimuse andmed</b> on seotud perega ja kustuvad meie andmebaasist koos perega. RevenueCat ja pood hoiavad ostude ajalugu oma reeglite järgi ka pärast seda (pere juhusliku tunnusega, mis ei ole enam sinuga seotud).</li>
   <li><b>Varukoopiad:</b> andmekao vältimiseks teeme kord nädalas andmebaasist varukoopia, mida hoitakse meeskonna parooliga kaitstud arvutis. Alles hoitakse 12 viimast koopiat. Kustutatud andmed kaovad varukoopiatest hiljemalt 3 kuu jooksul.</li>
   <li><b>Serveri logid</b> kustuvad teenusepakkuja tavapärase aja jooksul (üldjuhul mõne päevaga).</li>
 </ul>
@@ -91,6 +103,7 @@
 <h2 id="kustutamine">8. Konto ja andmete kustutamine</h2>
 <p><b>Rakenduses:</b> ava <b>Pere</b> vaheleht, keri alla ja vajuta <b>„Kustuta konto"</b>. Kinnita kustutamine. Konto ja sinu isikuandmed kustuvad kohe ja jäädavalt.</p>
 <p><b>Ilma rakenduseta:</b> kirjuta meile aadressil <a href="mailto:ofsahverapp@gmail.com?subject=Konto%20kustutamine">ofsahverapp@gmail.com</a> sellelt e-posti aadressilt, millega oled Sahverisse registreerunud, ja palu konto kustutada. Kustutame konto 30 päeva jooksul ja anname sellest teada.</p>
+<p><b>Tellimus:</b> konto kustutamine ei tühista tellimust. Tühista see enne oma App Store'i või Google Play konto seadetes, muidu võtab pood tasu edasi.</p>
 <p>Kustutamisel eemaldatakse sinu konto, nimi, e-post, liikmesus peredes, kasutuse loendurid ja turvaandmed. Mis jääb alles, on kirjas punktis 7 (pere ühine sisu teistele liikmetele ilma sinu nimeta ning varukoopiad kuni 3 kuud).</p>
 
 <h2 id="oigused">9. Sinu õigused</h2>
@@ -106,7 +119,7 @@
 <p>Kui leiad, et rikume sinu õigusi, võid pöörduda <b>Andmekaitse Inspektsiooni</b> poole (<a href="https://www.aki.ee">www.aki.ee</a>, info@aki.ee) või kohtusse.</p>
 
 <h2 id="lapsed">10. Lapsed</h2>
-<p>Sahverit võib iseseisvalt kasutada alates <b>13. eluaastast</b>. Alla 13-aastane laps võib Sahverit kasutada ainult lapsevanema või eestkostja nõusolekul ja tema järelevalve all. Kui saame teada, et alla 13-aastane on loonud konto ilma vanema nõusolekuta, kustutame selle.</p>
+<p>Sahveril vanusepiirangut ei ole. Kui oled alla 13-aastane, võid allergiaid ja dieete lisada ainult lapsevanema või eestkostja loal, sest nende andmete kasutamine põhineb nõusolekul. Alla 18-aastane võib tellimuse osta ainult lapsevanema või eestkostja nõusolekul.</p>
 
 <h2 id="turvalisus">11. Kuidas andmeid kaitseme</h2>
 <ul>
@@ -124,7 +137,7 @@
 <p>Aegumise teavitused tekitab telefon ise. Neid ei saadeta meie serverist ja nende jaoks ei koguta seadme tunnuseid.</p>
 
 <h2 id="muudatused">13. Muudatused</h2>
-<p>Võime seda poliitikat uuendada, näiteks uute funktsioonide või tasulise tellimuse lisandumisel. Olulistest muudatustest teatame rakenduses või e-postiga enne nende jõustumist. Kehtiv versioon on alati sellel lehel.</p>
+<p>Võime seda poliitikat uuendada, näiteks uute funktsioonide või teenusepakkujate lisandumisel. Olulistest muudatustest teatame rakenduses või e-postiga enne nende jõustumist. Kehtiv versioon on alati sellel lehel.</p>
 
 <footer>
   <p>ÕF Sahver · <a href="mailto:ofsahverapp@gmail.com">ofsahverapp@gmail.com</a> · <a href="../tingimused/">Kasutustingimused</a></p>
